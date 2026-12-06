@@ -1,0 +1,20 @@
+{
+  "name": "twython",
+  "package": "twython",
+  "version": "1.0.0",
+  "title": "مكتبة twython — مكتبة twython للغة APL للغة APL",
+  "description": "مكتبة twython للغة APL. كلمات عربية للغة APL تلف حزمة twython.",
+  "entry": "twython_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "twython"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "twython"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-twython"
+}
