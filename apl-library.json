@@ -3,7 +3,7 @@
  "package": "twython",
  "version": "1.0.0",
  "title": "مكتبة twython للغة APL",
- "description": "مكتبة twython للغة APL. كلمات عربية للغة APL تلف حزمة twython.",
+ "description": "غلاف لواجهة تويتر العادية والبثّية بأسماء عربية: المنشورات والتدفّق.",
  "entry": "twython_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
